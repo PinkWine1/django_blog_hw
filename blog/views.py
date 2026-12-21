@@ -14,6 +14,7 @@ def index(request):
         "blog_name" : BLOG_NAME,
         "description" : DESCRIPTION,
         "author": AUTHOR,
+        "tags": ["django", "python", "blog"],
     }
     return render(request, "blog/index.html", context)
 
